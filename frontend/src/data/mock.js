@@ -6,8 +6,8 @@ export const mockData = {
     logo: "https://customer-assets.emergentagent.com/job_23386686-d1ea-4231-ac0d-fa395dfa458a/artifacts/aorummr4_image.png",
     contact: {
       phones: ["+685648256541", "+6282335888130"],
-      instagram: "@pixelforge.id",
-      email: "hello@pixelforge.id"
+      instagram: "@pixel_forge.id",
+      email: "pixelforge482@gmail.com"
     }
   },
   services: [
